@@ -63,6 +63,7 @@ const Index = () => {
             Discover luxury properties in the most desirable locations
           </motion.p>
 {/* ... */}
+{/* ... */}
           {/* Search Bar */}
           <motion.div
             initial={{ opacity: 0, y: 50 }}
