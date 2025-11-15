@@ -41,7 +41,6 @@ const Index = () => {
             style={{ backgroundImage: `url(${heroImage})` }}
           />
         </motion.div>
-        <div className="absolute inset-0 bg-hero-overlay" />
         
         <motion.div 
           style={{ opacity }}
@@ -51,7 +50,7 @@ const Index = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-5xl md:text-7xl font-bold text-primary-foreground mb-6"
+            className="text-5xl md:text-7xl font-bold text-white mb-6"
           >
             Find Your Dream Home
           </motion.h1>
